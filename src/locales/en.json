@@ -1,0 +1,12 @@
+{
+  "title": "Smart Tourist Safety Monitoring System",
+  "digitalTouristID": "Digital Tourist ID",
+  "name": "Name",
+  "id": "ID",
+  "validUntil": "Valid Until",
+  "active": "ACTIVE",
+  "touristSafetyScore": "Tourist Safety Score",
+  "no_zone_alerts": "No zone alerts currently.",
+  "incident_alerts": "Current Incident Alerts",
+  "sos": "SOS"
+}

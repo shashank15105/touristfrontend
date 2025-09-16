@@ -1,0 +1,51 @@
+.container {
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 640px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 0.1);
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+
+.safeZone {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.riskyZone {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.incidentAlerts h4 {
+  margin-bottom: 10px;
+}
+
+.alert {
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  color: black;
+  font-weight: 600;
+}
+
+.info {
+  background-color: #60a5fa;
+  color: white;
+}
+
+.warning {
+  background-color: #fbbf24;
+  color: black;
+}
+
+.danger {
+  background-color: #ef4444;
+  color: white;
+}

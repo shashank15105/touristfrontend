@@ -1,0 +1,53 @@
+.scoreCard {
+  background-color: white;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 100%;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.scoreCard:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.scoreValue {
+  font-size: 64px;
+  font-weight: 800;
+  user-select: none;
+  color: #b87c04;
+}
+
+.green {
+  color: #16a34a;
+}
+
+.yellow {
+  color: #ca8a04;
+}
+
+.red {
+  color: #dc2626;
+}
+
+.barBackground {
+  background-color: #e0e7ff;
+  border-radius: 20px;
+  height: 14px;
+  margin-top: 20px;
+}
+
+.barFill {
+  background-color: #4338ca;
+  height: 14px;
+  border-radius: 20px;
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+  width: var(--progress, 0%);
+}
+
+@keyframes progressFill {
+  to {
+    width: var(--progress);
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "welcome": "ಸ್ವಾಗತ Smart Tourist Safety Monitoring System ಗೆ",
+  "digitalTouristID": "ಡಿಜಿಟಲ್ ಪ್ರವಾಸಿಗರ ಗುರುತು",
+  "active": "ಸಕ್ರಿಯ",
+  "name": "ಹೆಸರು",
+  "id": "ಗುರುತು ಸಂಖ್ಖೆ",
+  "validUntil": "ಮಾನ್ಯತೆ ಕೊನೆತು",
+  "touristSafetyScore": "ಪ್ರವಾಸಿಗರ ಸುರಕ್ಷತಾ ಅಂಕ",
+  "noZoneAlerts": "ಪ್ರಸ್ತುತ ಯಾವುದೇ ವಲಯ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ",
+  "currentIncidentAlerts": "ಪ್ರಸ್ತುತ ಘಟನೆ ಎಚ್ಚರಿಕೆಗಳು",
+  "heavyRains": "ಮಧ್ಯ ಬೆಂಗಳೂರು ಪ್ರದೇಶಗಳ ಬಳಿ ಭಾರೀ ಮಳೆ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ",
+  "roadBlocks": "ಪಬ್ಲಿಕ್ ಈವೆಂಟ್ ಕಾರಣದಿಂದ MG ರಸ್ತೆಯ ಬಳಿ ರಸ್ತೆ ನಿರ್ಬಂಧಗಳು",
+  "sos": "ಎಸ್ಓಎಸ್"
+}

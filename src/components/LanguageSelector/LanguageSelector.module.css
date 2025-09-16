@@ -1,0 +1,25 @@
+.dropdownContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.dropdown {
+  padding: 8px 14px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #4338ca;
+  background: #f9fafb;
+  color: #4338ca;
+  font-weight: 600;
+  transition: border-color 0.2s;
+  box-shadow: 0 2px 10px rgba(67, 56, 202, 0.06);
+  outline: none;
+  cursor: pointer;
+}
+
+.dropdown:focus {
+  border-color: #6b46c1;
+  box-shadow: 0 0 0 3px rgba(107, 70, 193, 0.15);
+}

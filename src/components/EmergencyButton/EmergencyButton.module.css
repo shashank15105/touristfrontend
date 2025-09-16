@@ -1,0 +1,29 @@
+.button {
+  width: 90px;
+  height: 90px;
+  background: radial-gradient(circle at center, #dc2626, #991b1b);
+  border-radius: 50%;
+  color: white;
+  font-weight: 900;
+  font-size: 28px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 7px 22px rgba(220, 38, 38, 0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  user-select: none;
+}
+
+.button:hover:not(:disabled) {
+  background: radial-gradient(circle at center, #991b1b, #dc2626);
+  transform: scale(1.12);
+  box-shadow: 0 12px 36px rgba(220, 38, 38, 0.9);
+}
+
+.button:disabled {
+  filter: grayscale(80%);
+  cursor: not-allowed;
+  box-shadow: none;
+}
